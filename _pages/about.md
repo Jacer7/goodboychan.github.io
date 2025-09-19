@@ -1,16 +1,14 @@
 ---
 layout: page
-title: About Me
+title: "About"
 permalink: /about/
 ---
 
-<p><img style="float: left;margin:5px 20px 5px 1px" src="{{site.baseurl}}/images/1489532533713.jpg" width="200px"></p>
+# Hui Zhang — Data Scientist & MLOps
 
-Hi, I’m Hui Zhang, a Data Scientist and Machine Learning Engineer with a Ph.D. in Neuroscience and over 10 years of experience in data analysis, predictive modeling, and research. I specialize in building end-to-end ML solutions using Python, SQL, Docker, and MLOps tools like MLflow and Airflow. My work spans healthcare, traffic forecasting, and product analytics—always driven by a passion for turning complex data into actionable insights. I enjoy collaborating across disciplines and continuously learning new technologies.
+I am a data scientist with 10+ years of experience in large‑scale **time‑series** and **imaging** analysis and 5+ years in **machine/deep learning**. I build end‑to‑end ML solutions—**from data engineering and modeling to reliable MLOps** (Git/DVC, MLflow, Airflow, Docker, CI/CD)—for clinical and industrial use cases.
 
-Feel free to explore my projects and connect!
+**Focus:** forecasting, risk modeling, A/B testing, data quality & monitoring.  
+**Tech:** Python (pandas, scikit‑learn, TensorFlow, PyTorch), SQL, R, FastAPI, PostgreSQL, Prometheus/Grafana.
 
-If you find something, or have a question about contents, just feel free to contact me through [mail](mailto:hzhang.davis@gmail.com).
-
-[^1]: See the datails of my experience [cv]({{site.baseurl}}/assets/attach/Hui_Zhang_resume_latest.pdf)
-
+I enjoy turning research ideas into production systems that are **auditable, maintainable, and fast to iterate**.
